@@ -1,0 +1,80 @@
+/* Estilo W3Schools */
+body {
+    font-family: 'Verdana', sans-serif;
+    margin: 0;
+    color: #222;
+}
+
+header {
+    background-color: #04AA6D;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 span { font-size: 14px; display: block; opacity: 0.8; }
+
+.container { display: flex; }
+
+.sidebar {
+    min-width: 200px;
+    background-color: #f1f1f1;
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    padding-top: 20px;
+    border-right: 1px solid #ddd;
+}
+
+.sidebar a {
+    display: block;
+    padding: 10px 20px;
+    color: black;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.sidebar a:hover { background-color: #ddd; }
+
+.content { padding: 20px 50px; flex-grow: 1; }
+
+section { margin-bottom: 60px; }
+
+h2 { border-bottom: 2px solid #04AA6D; padding-bottom: 10px; }
+
+.example {
+    background-color: #E7E9EB;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+pre {
+    background-color: white;
+    padding: 15px;
+    border-left: 5px solid #04AA6D;
+    overflow-x: auto;
+}
+
+.btn-try {
+    background-color: #04AA6D;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#cajaColor {
+    width: 200px;
+    height: 80px;
+    background-color: #2196F3;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+.result { color: #04AA6D; font-weight: bold; margin-top: 10px; }
