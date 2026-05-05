@@ -3,9 +3,175 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>WEB PARA EL EXMAEN</title>
+    <title>JS Tutorial - Repaso Completo RA7</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Hola, Mundo!</h1>
+
+<header>
+    <h1>JS Review <span>Llenguatges de Marques - RA7</span></h1>
+</header>
+
+<div class="container">
+    <nav class="sidebar">
+        <a href="#variables">Variables y Tipos</a>
+        <a href="#operadores">Operadores</a>
+        <a href="#condicionales">Condicionales</a>
+        <a href="#bucles">Bucles</a>
+        <a href="#arrays">Arrays</a>
+        <a href="#funciones">Funciones</a>
+        <a href="#dom">DOM</a>
+        <a href="#eventos">Eventos</a>
+        <a href="#math">Math</a>
+        <a href="#strings">Strings</a>
+        <a href="#fechas">Fechas</a>
+        <a href="#formularios">Formularios</a>
+        <a href="#errores">Errores típicos</a>
+    </nav>
+
+    <main class="content">
+        <!-- 1. Variables -->
+        <section id="variables">
+            <h2>Variables y Tipos</h2>
+            <p>Las variables son contenedores para almacenar datos. En JS moderno usamos <b>let</b> para valores variables y <b>const</b> para constantes que no cambian.</p>
+            <div class="example">
+                <h3>Ejemplo:</h3>
+                <pre>const nombre = "Alex"; // String<br>let edad = 20; // Number<br>let esEstudiante = true; // Boolean</pre>
+                <p><b>Explicación:</b> Definimos un texto inmutable, un número que puede cambiar y un valor verdadero/falso.</p>
+            </div>
+        </section>
+
+        <!-- 2. Operadores -->
+        <section id="operadores">
+            <h2>Operadores</h2>
+            <p>Se usan para realizar operaciones matemáticas o comparaciones lógicas entre valores.</p>
+            <div class="example">
+                <pre>let suma = 10 + 5; // 15<br>let igual = (10 === "10"); // false (compara valor y tipo)</pre>
+                <p><b>Explicación:</b> El operador <code>===</code> es más seguro que <code>==</code> porque verifica que el tipo de dato sea el mismo.</p>
+            </div>
+        </section>
+
+        <!-- 3. Condicionales -->
+        <section id="condicionales">
+            <h2>Condicionales</h2>
+            <p>Permiten ejecutar un código solo si se cumple una condición específica mediante <code>if</code> y <code>else</code>.</p>
+            <div class="example">
+                <pre>if (nota >= 5) {<br>  console.log("Aprobado");<br>} else {<br>  console.log("Suspendido");<br>}</pre>
+                <p><b>Explicación:</b> Si la variable 'nota' es 5 o más, el programa muestra un mensaje positivo; si no, el negativo.</p>
+            </div>
+        </section>
+
+        <!-- 4. Bucles -->
+        <section id="bucles">
+            <h2>Bucles</h2>
+            <p>Los bucles como <code>for</code> repiten una acción un número determinado de veces.</p>
+            <div class="example">
+                <pre>for (let i = 0; i < 5; i++) {<br>  console.log("Vuelta " + i);<br>}</pre>
+                <p><b>Explicación:</b> Este código imprimirá un mensaje 5 veces, empezando por el 0 y parando antes de llegar al 5.</p>
+            </div>
+        </section>
+
+        <!-- 5. Arrays -->
+        <section id="arrays">
+            <h2>Arrays</h2>
+            <p>Un array es una lista que puede contener varios valores en una sola variable, accesibles por su índice.</p>
+            <div class="example">
+                <pre>const frutas = ["Manzana", "Pera", "Plátano"];<br>console.log(frutas[0]); // Manzana</pre>
+                <p><b>Explicación:</b> Los arrays empiezan siempre en la posición 0. Aquí accedemos al primer elemento de la lista.</p>
+            </div>
+        </section>
+
+        <!-- 6. Funciones -->
+        <section id="funciones">
+            <h2>Funciones</h2>
+            <p>Son bloques de código que se pueden reutilizar llamándolos por su nombre.</p>
+            <div class="example">
+                <pre>function saludar(nombre) {<br>  return "Hola " + nombre;<br>}</pre>
+                <p><b>Explicación:</b> La función recibe un 'nombre' como parámetro y devuelve un saludo personalizado.</p>
+            </div>
+        </section>
+
+        <!-- 7. DOM -->
+        <section id="dom">
+            <h2>DOM</h2>
+            <p>El DOM permite a JS modificar el contenido, estilo y estructura de la página HTML.</p>
+            <div class="example">
+                <pre>document.getElementById("titulo").style.color = "red";</pre>
+                <p><b>Explicación:</b> Buscamos un elemento por su ID y le cambiamos el color de texto a rojo mediante JS.</p>
+            </div>
+        </section>
+
+        <!-- 8. Eventos (INTERACTIVO 1) -->
+        <section id="eventos">
+            <h2>Eventos</h2>
+            <p>Son acciones que ocurren en el navegador. Podemos "escucharlos" para ejecutar código.</p>
+            <div class="example">
+                <h3>Prueba:</h3>
+                <div id="cajaColor" onmouseover="cambiarColor(true)" onmouseout="cambiarColor(false)">Pasa el ratón aquí</div>
+                <p><b>Explicación del ejemplo:</b> Usamos <code>onmouseover</code> para detectar cuándo el ratón entra en el área de la caja.</p>
+            </div>
+        </section>
+
+        <!-- 9. Math (INTERACTIVO 2) -->
+        <section id="math">
+            <h2>Objeto Math</h2>
+            <p>Proporciona funciones para cálculos matemáticos complejos como potencias, raíces o azar.</p>
+            <div class="example">
+                <h3>Try it:</h3>
+                <button onclick="generarAleatorio()" class="btn-try">Lanzar Dado</button>
+                <p id="resMath" class="result">Resultado: </p>
+                <p><b>Explicación del ejemplo:</b> <code>Math.random()</code> genera un decimal que transformamos en un entero del 1 al 6.</p>
+            </div>
+        </section>
+
+        <!-- 10. Strings (INTERACTIVO 3) -->
+        <section id="strings">
+            <h2>Strings</h2>
+            <p>Las cadenas de texto tienen métodos para ser analizadas o transformadas.</p>
+            <div class="example">
+                <h3>Analizador:</h3>
+                <input type="text" id="inputTexto" placeholder="Escribe..." oninput="analizarTexto()">
+                <p id="resStrings" class="result">Longitud: 0 | Mayúsculas: </p>
+                <p><b>Explicación del ejemplo:</b> Usamos <code>.length</code> para contar y <code>.toUpperCase()</code> para transformar el texto.</p>
+            </div>
+        </section>
+
+        <!-- 11. Fechas -->
+        <section id="fechas">
+            <h2>Fechas</h2>
+            <p>El objeto <code>Date</code> permite trabajar con momentos en el tiempo.</p>
+            <div class="example">
+                <pre>let hoy = new Date();<br>let año = hoy.getFullYear();</pre>
+                <p><b>Explicación:</b> Creamos una instancia del tiempo actual y extraemos únicamente el año de cuatro dígitos.</p>
+            </div>
+        </section>
+
+        <!-- 12. Formularios -->
+        <section id="formularios">
+            <h2>Formularios</h2>
+            <p>JS se usa para validar que los datos introducidos por el usuario sean correctos antes de enviarlos.</p>
+            <div class="example">
+                <pre>let valor = document.getElementById("email").value;<br>if(valor === "") alert("Campo vacío");</pre>
+                <p><b>Explicación:</b> Accedemos a la propiedad <code>.value</code> de un input para comprobar si el usuario escribió algo.</p>
+            </div>
+        </section>
+
+        <!-- 13. Errores típicos -->
+        <section id="errores">
+            <h2>Errores típicos</h2>
+            <p>Incluso los programadores expertos cometen fallos básicos. Estos son los más comunes:</p>
+            <div class="example">
+                <ul>
+                    <li><b>Confundir = con ==:</b> Usar un solo igual en un <code>if</code> (asigna en lugar de comparar).</li>
+                    <li><b>Cargar el script antes:</b> Intentar tocar el DOM antes de que el HTML exista.</li>
+                    <li><b>Null vs Undefined:</b> Acceder a una propiedad de algo que no existe (Uncaught TypeError).</li>
+                </ul>
+                <p><b>Explicación:</b> Identificar estos errores en la consola del navegador (F12) es clave para aprender.</p>
+            </div>
+        </section>
+    </main>
+</div>
+
+<script src="script.js"></script>
 </body>
 </html>
